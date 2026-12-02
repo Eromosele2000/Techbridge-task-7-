@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "TechBridge Homepage",
+    "description": "Build the TechBridge homepage using HTML5 and CSS3.",
+    "status": "completed"
+  },
+  {
+    "id": 2,
+    "title": "Programs Experience",
+    "description": "Create a programs page showcasing the TechBridge learning programs.",
+    "status": "completed"
+  },
+  {
+    "id": 3,
+    "title": "Dropped Task",
+    "description": "This task was dropped by TechBridge and required no submission.",
+    "status": "completed"
+  },
+  {
+    "id": 4,
+    "title": "Interactive Internship Roadmap",
+    "description": "Build an interactive roadmap for the Web Development and Data Analytics tracks.",
+    "status": "completed"
+  },
+  {
+    "id": 5,
+    "title": "Challenge Hub",
+    "description": "Build a Challenge Hub with interactive challenge cards and filtering.",
+    "status": "completed"
+  },
+  {
+    "id": 6,
+    "title": "Intern Dashboard",
+    "description": "Build an interactive dashboard with progress tracking and a Technology Explorer.",
+    "status": "completed"
+  },
+  {
+    "id": 7,
+    "title": "Task Management API",
+    "description": "Build a backend API using Node.js and Express.js and connect it to the dashboard.",
+    "status": "not started"
+  },
+  {
+    "id": 8,
+    "title": "Final Internship Project",
+    "description": "Complete the final Web Development internship project.",
+    "status": "not started"
+  }
+]
